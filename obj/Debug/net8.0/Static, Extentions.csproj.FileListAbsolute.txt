@@ -1,0 +1,15 @@
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.AssemblyInfoInputs.cache
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.AssemblyInfo.cs
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.csproj.CoreCompileInputs.cache
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.sourcelink.json
+C:\Users\Vito\Desktop\apa101\Static, Extentions\bin\Debug\net8.0\Static, Extentions.exe
+C:\Users\Vito\Desktop\apa101\Static, Extentions\bin\Debug\net8.0\Static, Extentions.deps.json
+C:\Users\Vito\Desktop\apa101\Static, Extentions\bin\Debug\net8.0\Static, Extentions.runtimeconfig.json
+C:\Users\Vito\Desktop\apa101\Static, Extentions\bin\Debug\net8.0\Static, Extentions.dll
+C:\Users\Vito\Desktop\apa101\Static, Extentions\bin\Debug\net8.0\Static, Extentions.pdb
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.dll
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\refint\Static, Extentions.dll
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.pdb
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\Static, Extentions.genruntimeconfig.cache
+C:\Users\Vito\Desktop\apa101\Static, Extentions\obj\Debug\net8.0\ref\Static, Extentions.dll
